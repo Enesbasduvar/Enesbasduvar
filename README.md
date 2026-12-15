@@ -1,28 +1,44 @@
-# Enes Başduvar
+<h1 align="center">Enes Başduvar</h1>
+<p align="center"><strong>ES Global Yazılım A.Ş. Sahibi &nbsp;·&nbsp; Bilgisayar Mühendisi</strong><br>
+ERP Sistemleri &nbsp;·&nbsp; Kurumsal Yapay Zekâ &nbsp;·&nbsp; Sistem Entegrasyonu</p>
+<p align="center"><a href="https://esglb.com/tr">ES Global</a> &nbsp; / &nbsp; <a href="https://esglb.com/tr/references">Referanslar</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/enes-basduvar/">LinkedIn</a></p>
 
-**Computer Engineer · ERP & Enterprise AI · [ES Global](https://esglb.com/)**
+İstanbul merkezli [ES Global Yazılım A.Ş.](https://esglb.com/tr/company) bünyesinde ERP ve kurumsal yapay zekâ çalışmalarına liderlik ediyorum. Ekibimiz bugüne kadar 40’tan fazla kurumsal proje tamamladı. Geliştirdiğimiz üç ürünün işletmesini de üstleniyoruz.
 
-I build software for the people who manage inventory, plan production, and review complex documents. At ES Global, I work on custom ERP systems and AI tools that help teams ask questions about their data and check the evidence behind an answer.
+Mühendislik çalışmalarımın odağında **izlenebilirlik** var. İlaç üretiminde bir partinin hangi hammaddelerle üretildiğini ve hangi kalite onaylarından geçtiğini kayıt altına alıyoruz. Yapay zekâ uygulamalarında ise kullanıcıya yanıtın dayandığı işlem kaydını veya belge maddesini gösteriyoruz.
 
-## What we build at ES Global
+## Seçili ERP projeleri
 
-| Product | How teams use it |
+[ERP Portal](https://esglb.com/tr/products#erp-portal) altyapısını her kurumun iş akışına göre uyarlıyoruz. Aynı ekip saha analizinden veri aktarımına, kullanıcı eğitiminden canlı sistem desteğine kadar projeyi yürütüyor.
+
+| Kurum | ES Global ekibiyle geliştirdiğimiz sistemler |
 | --- | --- |
-| [**ERP Portal**](https://esglb.com/tr/products) | Connect purchasing, inventory, production, and finance in a system tailored to each company’s workflow. Teams can query operational data in plain language. |
-| [**Cohavena**](https://cohavena.com/) | Compare documents and trace each finding to the original page and clause. Our first industry focus is insurance. |
-| [**Eczamız**](https://eczamiz.com/) | Match orders with nearby open pharmacies based on stock availability and track delivery in real time. |
+| **İstanbul İlaç** | Üretim planlaması, hammadde ihtiyaç hesabı ve maliyet takibini mevcut muhasebe sistemine çift yönlü bağladık. |
+| **Final İlaç** | Parti ve seri takibini, kalite kontrol onaylarını ve mevzuat bildirimlerini üretimden sevkiyata kadar tek iş akışında birleştirdik. |
+| **MasterCare** | Stok, sipariş ve bayi yönetimine, satış ve iade kayıtlarını doğal dilde sorgulayan bir asistan ekledik. |
+| **Skin Sensual** | Web mağazası, pazaryerleri ve deponun aynı stok kayıtlarıyla çalışmasını sağladık. |
+| **Final Tüp** | Bayi siparişlerini, rota planlamasını ve sahada tahsilatı bir araya getirdik. Bayi hesaplarını muhasebe sistemiyle eşitledik. |
 
-I also work on the integrations behind these products, connecting accounting software, e-invoicing services, and mobile apps through APIs.
+## Geliştirdiğimiz ürünler
+
+**[ERP Portal](https://esglb.com/tr/products#erp-portal) &nbsp;·&nbsp; Kurumsal kaynak planlama**  
+Satın alma, stok, üretim ve finans ekipleri kendi yetkileriyle aynı sistemde çalışır. Yapay zekâ asistanı, yanıtlarında dayandığı işlem kayıtlarını gösterir.
+
+**[Cohavena](https://cohavena.com/) &nbsp;·&nbsp; Kurumsal yapay zekâ**  
+İlk sektör uygulamasını sigortacılık için geliştirdik. Uzmanlar belgeleri karşılaştırabilir, her bulguyu ilgili sayfa ve maddeden doğrulayabilir. Kurum, verilerinin nerede işleneceğini seçer.
+
+**[Eczamız](https://eczamiz.com/) &nbsp;·&nbsp; Sağlık teknolojileri**  
+Platform siparişi konum ve stok bilgisine göre açık bir eczaneyle eşleştirir. Kullanıcı, eczacı ve kurye teslimat sürecini kendi uygulamalarından takip eder.
 
 <details>
-<summary><strong>Türkçe · Hakkımda</strong></summary>
+<summary><strong>English · Executive profile</strong></summary>
 
-Bilgisayar mühendisiyim. [ES Global](https://esglb.com/tr) bünyesinde şirketlerin iş süreçlerine özel ERP sistemleri ve kurumsal yapay zekâ uygulamaları geliştiriyorum. Bir projeye başlarken önce işi yapan ekiple süreci inceliyorum. Örneğin bir siparişin stok, üretim ve muhasebe kayıtlarına nasıl yansıdığını takip ediyorum.
+I am a computer engineer and the owner of [ES Global Yazılım A.Ş.](https://esglb.com/), an Istanbul-based software company. I lead our work on custom ERP systems and enterprise AI for pharmaceutical manufacturers, healthcare suppliers, and distribution networks.
 
-**ERP Portal** ile ekiplerin bu verileri kendi ifadeleriyle sorgulamasını sağlıyoruz. **Cohavena** ile sigorta ekiplerinin belgeleri karşılaştırmasına ve her bulguyu ilgili sayfa ve maddeden doğrulamasına yardımcı oluyoruz. **Eczamız** ise siparişten teslimata kadar kullanıcıları, eczaneleri ve kuryeleri aynı platformda buluşturuyor.
+Our team has delivered more than 40 enterprise projects. We also develop and operate three products. **ERP Portal** connects business operations and lets teams verify AI answers against transaction records. **Cohavena** helps insurance professionals trace document findings to specific pages and clauses. **Eczamız** coordinates orders and deliveries across pharmacies and couriers.
 
 </details>
 
-## Contact
+## Kurumsal iletişim
 
-[ES Global](https://esglb.com/) · [LinkedIn](https://www.linkedin.com/in/enes-basduvar/) · [enes.basduvar@esglb.com](mailto:enes.basduvar@esglb.com) · [enes.basduvar@ii.tr](mailto:enes.basduvar@ii.tr)
+[enes.basduvar@esglb.com](mailto:enes.basduvar@esglb.com) &nbsp; · &nbsp; [enes.basduvar@ii.tr](mailto:enes.basduvar@ii.tr) &nbsp; · &nbsp; [esglb.com](https://esglb.com/)
