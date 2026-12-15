@@ -1,44 +1,53 @@
-<h1 align="center">Enes Başduvar</h1>
-<p align="center"><strong>ES Global Yazılım A.Ş. Sahibi &nbsp;·&nbsp; Bilgisayar Mühendisi</strong><br>
-ERP Sistemleri &nbsp;·&nbsp; Kurumsal Yapay Zekâ &nbsp;·&nbsp; Sistem Entegrasyonu</p>
-<p align="center"><a href="https://esglb.com/tr">ES Global</a> &nbsp; / &nbsp; <a href="https://esglb.com/tr/references">Referanslar</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/enes-basduvar/">LinkedIn</a></p>
+# Enes Başduvar
 
-İstanbul merkezli [ES Global Yazılım A.Ş.](https://esglb.com/tr/company) bünyesinde ERP ve kurumsal yapay zekâ çalışmalarına liderlik ediyorum. Ekibimiz bugüne kadar 40’tan fazla kurumsal proje tamamladı. Geliştirdiğimiz üç ürünün işletmesini de üstleniyoruz.
+**Enterprise Software & Artificial Intelligence**
 
-Mühendislik çalışmalarımın odağında **izlenebilirlik** var. İlaç üretiminde bir partinin hangi hammaddelerle üretildiğini ve hangi kalite onaylarından geçtiğini kayıt altına alıyoruz. Yapay zekâ uygulamalarında ise kullanıcıya yanıtın dayandığı işlem kaydını veya belge maddesini gösteriyoruz.
+[ES Global](https://esglb.com/) · [LinkedIn](https://www.linkedin.com/in/enes-basduvar/) · [Contact](mailto:enes.basduvar@esglb.com)
 
-## Seçili ERP projeleri
+**English** · [Türkçe](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.tr.md) · [Deutsch](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.de.md) · [Français](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.fr.md) · [Italiano](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.it.md) · [Español](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.es.md) · [Português](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.pt.md) · [Nederlands](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.nl.md) · [Vlaams](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.nl-BE.md) · [Latina](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.la.md)  
+[简体中文](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.zh-CN.md) · [日本語](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.ja.md) · [한국어](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.ko.md) · [العربية](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.ar.md) · [فارسی](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.fa.md) · [Русский](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.ru.md) · [Polski](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.pl.md) · [हिन्दी](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.hi.md) · [Ελληνικά](https://github.com/Enesbasduvar/Enesbasduvar/blob/main/README.el.md)
 
-[ERP Portal](https://esglb.com/tr/products#erp-portal) altyapısını her kurumun iş akışına göre uyarlıyoruz. Aynı ekip saha analizinden veri aktarımına, kullanıcı eğitiminden canlı sistem desteğine kadar projeyi yürütüyor.
+---
 
-| Kurum | ES Global ekibiyle geliştirdiğimiz sistemler |
+### About
+
+I lead [**ES Global Yazılım A.Ş.**](https://esglb.com/), an Istanbul-based technology company specializing in enterprise software, artificial intelligence, and systems integration.
+
+My work encompasses enterprise architecture, product strategy, and the development of intelligent software systems for pharmaceutical manufacturing, healthcare, distribution, and commerce.
+
+At ES Global, we develop proprietary technology and tailored enterprise solutions, with a long-term focus on operational efficiency, data integrity, and sustainable software architecture.
+
+### Products
+
+| Product | Focus |
 | --- | --- |
-| **İstanbul İlaç** | Üretim planlaması, hammadde ihtiyaç hesabı ve maliyet takibini mevcut muhasebe sistemine çift yönlü bağladık. |
-| **Final İlaç** | Parti ve seri takibini, kalite kontrol onaylarını ve mevzuat bildirimlerini üretimden sevkiyata kadar tek iş akışında birleştirdik. |
-| **MasterCare** | Stok, sipariş ve bayi yönetimine, satış ve iade kayıtlarını doğal dilde sorgulayan bir asistan ekledik. |
-| **Skin Sensual** | Web mağazası, pazaryerleri ve deponun aynı stok kayıtlarıyla çalışmasını sağladık. |
-| **Final Tüp** | Bayi siparişlerini, rota planlamasını ve sahada tahsilatı bir araya getirdik. Bayi hesaplarını muhasebe sistemiyle eşitledik. |
+| [**ERP Portal**](https://esglb.com/tr/products#erp-portal) | AI-powered enterprise resource planning and business process management. |
+| [**Cohavena**](https://cohavena.com/) | Enterprise artificial intelligence, document intelligence, and decision support. |
+| [**Eczamız**](https://eczamiz.com/) | Digital healthcare infrastructure and pharmaceutical delivery management. |
 
-## Geliştirdiğimiz ürünler
+### Selected Enterprise Projects
 
-**[ERP Portal](https://esglb.com/tr/products#erp-portal) &nbsp;·&nbsp; Kurumsal kaynak planlama**  
-Satın alma, stok, üretim ve finans ekipleri kendi yetkileriyle aynı sistemde çalışır. Yapay zekâ asistanı, yanıtlarında dayandığı işlem kayıtlarını gösterir.
+| Organization | Scope |
+| --- | --- |
+| **İstanbul İlaç** | Pharmaceutical manufacturing, production planning and cost management. |
+| **Final İlaç** | Batch traceability, quality assurance and regulatory reporting. |
+| **MasterCare** | Healthcare distribution and AI-assisted business intelligence. |
+| **Skin Sensual** | Omnichannel commerce and integrated inventory management. |
+| **Final Tüp** | Distribution, logistics and financial integration. |
 
-**[Cohavena](https://cohavena.com/) &nbsp;·&nbsp; Kurumsal yapay zekâ**  
-İlk sektör uygulamasını sigortacılık için geliştirdik. Uzmanlar belgeleri karşılaştırabilir, her bulguyu ilgili sayfa ve maddeden doğrulayabilir. Kurum, verilerinin nerede işleneceğini seçer.
+[Explore our portfolio →](https://esglb.com/tr/references)
 
-**[Eczamız](https://eczamiz.com/) &nbsp;·&nbsp; Sağlık teknolojileri**  
-Platform siparişi konum ve stok bilgisine göre açık bir eczaneyle eşleştirir. Kullanıcı, eczacı ve kurye teslimat sürecini kendi uygulamalarından takip eder.
+### Data Protection & Governance
 
-<details>
-<summary><strong>English · Executive profile</strong></summary>
+Our software development lifecycle incorporates the requirements of the European Union’s General Data Protection Regulation (GDPR), embedding privacy by design and by default throughout system architecture, implementation, and operation.
 
-I am a computer engineer and the owner of [ES Global Yazılım A.Ş.](https://esglb.com/), an Istanbul-based software company. I lead our work on custom ERP systems and enterprise AI for pharmaceutical manufacturers, healthcare suppliers, and distribution networks.
+### Corporate Contact
 
-Our team has delivered more than 40 enterprise projects. We also develop and operate three products. **ERP Portal** connects business operations and lets teams verify AI answers against transaction records. **Cohavena** helps insurance professionals trace document findings to specific pages and clauses. **Eczamız** coordinates orders and deliveries across pharmacies and couriers.
+[enes.basduvar@esglb.com](mailto:enes.basduvar@esglb.com)  
+[enes.basduvar@ii.tr](mailto:enes.basduvar@ii.tr)
 
-</details>
+[www.esglb.com](https://esglb.com/)
 
-## Kurumsal iletişim
+---
 
-[enes.basduvar@esglb.com](mailto:enes.basduvar@esglb.com) &nbsp; · &nbsp; [enes.basduvar@ii.tr](mailto:enes.basduvar@ii.tr) &nbsp; · &nbsp; [esglb.com](https://esglb.com/)
+*ES Global Yazılım A.Ş. · Istanbul, Türkiye*
